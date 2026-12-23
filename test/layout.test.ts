@@ -51,6 +51,18 @@ test('a finding that fits on one page isn\'t torn apart', () => {
   }
 });
 
+test('the word in front is never left alone at the foot of a page', () => {
+  for (let n = 1; n < 40; n++) for (const p of layout(withFindings(finding({ id: 'first', evidence: Array(n).fill('one line') }), finding({ text: 'bread '.repeat(900).trim() }))))
+    for (const t of texts(p)) if (t.lines[0] === 'Problem') assert.ok(texts(p).some(o => o.x > t.x && o.y === t.y - 2), `${n} lines before it`);
+});
+
+test('a very long address leaves room for the three counts', () => {
+  for (let n = 100; n < 2500; n += 100) for (const p of layout(check(but({ url: `https://bakery.example/${'x'.repeat(n)}` }))))
+    for (const i of p) assert.ok(i.y + i.h <= PAGE.height, `${n} characters`);
+});
+
+test('bold is measured as bold', () => assert.ok(width('Not checked', { size: 13, bold: true }) > width('Not checked', { size: 13 }) + 1));
+
 test('what wasn\'t checked is counted on the first page and named later', () => {
   const pages = layout(example('bakery'));
   assert.match(words(pages.slice(0, 1)), /6\nproblems\n5\nnot checked\n7\nok\n/);
@@ -84,7 +96,12 @@ test('letters the font has are kept, and one it doesn\'t have stops the program'
   assert.match(words(layout(withFindings(finding({ evidence: ['Łódź → 5 €, Ζωή, хлеб'] })))), /Łódź → 5 €, Ζωή, хлеб/);
   for (const [bad, code] of [['🥐', '1F950'], ['面包', '9762'], ['לחם', '05DC'], ['\ud800', 'D800']] as const)
     assert.throws(() => layout(withFindings(finding({ evidence: [`now ${bad}`] }))), { message: new RegExp(`finding 1 \\(phone\\).*U\\+${code}`) });
+  assert.throws(() => layout(withFindings(finding({ text: '\ud800' }))), /half a character/);
   assert.throws(() => layout(check(but({ url: 'https://bakery.example/🥐' }))), /the address has a character/);
+  assert.throws(() => layout(check(but({ finalUrl: 'https://bakery.example/🥐' }))), /the final address has a character/);
+  assert.throws(() => layout(unread('it said 🥐')), /"why" has a character/);
+  const older = check(but({ at: '2026-11-03T09:12:00.000Z', findings: [finding({ text: 'No 🥐 was found' })] }));
+  assert.throws(() => layout(example('bakery'), { comparison: compare(older, example('bakery')) }), /the older audit has a character/);
 });
 
 test('words are kept whole, and only one longer than a line is broken', () => {

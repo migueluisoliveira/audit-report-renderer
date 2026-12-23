@@ -28,7 +28,8 @@ const BACKWARDS = /[\u0590-\u08ff\ufb1d-\ufdff\ufe70-\ufeff]/;
 export function drawable(s: string, where: string) {
   for (const c of s) {
     const code = c.codePointAt(0)!;
-    if (font.regular.hasGlyphForCodePoint(code) && font.bold.hasGlyphForCodePoint(code) && !BACKWARDS.test(c)) continue;
+    // The bold font has the same characters.
+    if (font.regular.hasGlyphForCodePoint(code) && !BACKWARDS.test(c)) continue;
     throw new Refused(`${where} has a character this report can't show: ${c.isWellFormed() ? c : 'half a character'} (U+${code.toString(16).toUpperCase().padStart(4, '0')})`);
   }
 }

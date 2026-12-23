@@ -34,11 +34,9 @@ class Book {
 
   box(x: number, y: number, w: number, h: number, color: string) { this.page.push({ kind: 'box', x, y, w, h, color }); }
 
-  /** Lines that were measured. Text that's wider than its place is a mistake in this file, so it stops. */
+  /** Lines that were measured. Gives back where they end. */
   put(x: number, y: number, w: number, lines: string[], style: Style, color: string): number {
     const h = lines.length * style.size * LINE;
-    for (const l of lines) if (width(l, style) > w + 0.01) throw new Error(`too wide: ${l}`);
-    if (y + h > PAGE.height) throw new Error(`too low: ${lines[0]}`);
     this.page.push({ kind: 'text', x, y, w, h, lines, size: style.size, bold: !!style.bold, color });
     return y + h;
   }

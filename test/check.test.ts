@@ -32,6 +32,7 @@ test('an answer, an area or a format nobody knows is refused', () => {
   refused(but({ findings: [{ ...finding(), area: 'nis2' }] }), /"area" is "nis2"/);
   refused(but({ read: true }), /"read" is true/);
   refused(but({ format: 2 }), /format 1/);
+  refused(but({ why: null }), /"why" isn't text/);
 });
 test('empty text is refused', () => {
   refused(but({ findings: [finding({ text: ' \u200b\n' })] }), /finding 1: "text" is empty/);
@@ -40,6 +41,7 @@ test('empty text is refused', () => {
 test('a date that doesn\'t exist is refused, not moved to March', () => {
   refused(but({ at: '2026-02-31T10:00:00.000Z' }), /"at"/);
   refused(but({ at: '15/12/2026' }), /"at"/);
+  refused(but({ at: '2026-13-01T10:00:00.000Z' }), /"at" isn't a date/);
 });
 test('only web addresses are addresses', () => {
   refused(but({ url: 'bakery' }), /"url" isn't a web address/);

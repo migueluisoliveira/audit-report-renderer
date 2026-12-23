@@ -18,7 +18,7 @@ async function inPdf(file: Buffer) {
     pages.push((await p.getTextContent()).items.map(i => 'str' in i ? i.str : '').join(''));
     sizes.push(p.view.slice(2));
   }
-  return { pages, sizes, title: ((await doc.getMetadata()).info as { Title: string }).Title };
+  return { pages, sizes, title: ((await doc.getMetadata()).info as { Title: string }).Title, language: ((await doc.getMetadata()).info as { Language: string }).Language };
 }
 
 async function inPptx(file: Buffer) {
@@ -37,8 +37,9 @@ for (const [name, audit, comparison] of [['bakery', example('bakery')], ['too-lo
   });
 
 test('PowerPoint is told where everything is, and may neither wrap nor shrink it', async () => {
-  const pages = layout(example('bakery')), { slides } = await inPptx(await pptx(pages, 'x'));
+  const pages = layout(example('too-long')), { slides } = await inPptx(await pptx(pages, 'x'));
   slides.forEach((s, n) => {
+    assert.equal(s.match(/<a:br\b/g)?.length ?? 0, pages[n]!.reduce((k, i) => k + (i.kind === 'text' ? i.lines.length - 1 : 0), 0), 'lines end where the layout says');
     const places = [...s.matchAll(/<a:off x="(\d+)" y="(\d+)"\/><a:ext cx="(\d+)" cy="(\d+)"\/>/g)].map(m => m.slice(1, 5).map(v => Number(v) / 12700)).slice(-pages[n]!.length);
     pages[n]!.forEach((i, k) => [i.x, i.y, i.w, i.h].forEach((v, d) => assert.ok(Math.abs(v - places[k]![d]!) < 0.01, `slide ${n + 1}, item ${k}`)));
     assert.equal(s.match(/<a:bodyPr[^>]*wrap="none"/g)?.length, pages[n]!.filter(i => i.kind === 'text').length);
@@ -52,5 +53,7 @@ test('nothing from the audited page becomes a link, and signs like & and < stay 
   for (const s of deck.slides) assert.doesNotMatch(s, /hlinkClick/);
   assert.doesNotMatch(doc.toString('latin1'), /\/URI/);
   assert.match(deck.core, /<dc:title>Bread &amp; &lt;cakes&gt;<\/dc:title>/);
-  assert.equal((await inPdf(doc)).title, title);
+  const said = await inPdf(doc);
+  assert.deepEqual([said.title, said.language], [title, 'en']);
+  assert.match(doc.toString('latin1'), /\/DisplayDocTitle true/);
 });

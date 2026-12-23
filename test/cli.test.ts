@@ -25,7 +25,7 @@ test('a refused audit gives code 2, names the file and the field, and writes not
 test('a file that isn\'t there, isn\'t JSON, or an ending nobody knows gives code 2 and no program paths', () => {
   for (const [args, says] of [
     [['nothing.json', '--out', join(dir, 'a.pdf')], /nothing\.json can't be read/], [[file('text.json', 'hello'), '--out', join(dir, 'a.pdf')], /isn't JSON/],
-    [['examples/bakery.json', '--out', join(dir, 'a.docx')], /\.pdf or \.pptx/], [['examples/bakery.json'], /--out/], [['--score', 'examples/bakery.json'], /--score/],
+    [['examples/bakery.json', '--out', join(dir, 'a.docx')], /\.pdf or \.pptx/], [['examples/bakery.json'], /--out/], [['examples/bakery.json', 'examples/too-long.json', '--out', join(dir, 'a.pdf')], /one audit/], [['--score', 'examples/bakery.json'], /--score/],
     [['examples/bakery.json', '--out', join(dir, 'no', 'folder.pdf')], /ENOENT/],
   ] as const) {
     const r = run(...args);

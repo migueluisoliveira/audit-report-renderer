@@ -1,4 +1,7 @@
 import assert from 'node:assert/strict';
+import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { test } from 'node:test';
 import { brand, contrast } from '../src/brand.ts';
 import { layout } from '../src/layout.ts';
@@ -44,9 +47,21 @@ test('the logo is on the first page only, inside its place and not stretched', (
   assert.ok(w <= 200 && h <= 60 && x + w === 900 && Math.abs(w / h - 400 / 120) < 0.001);
   assert.equal(pictures(made({ logo: undefined }))[0]!.length, 0);
 });
+const file = (bytes: Buffer) => { const f = join(mkdtempSync(join(tmpdir(), 'logo-')), 'logo.png'); writeFileSync(f, bytes); return f; };
+const head = readFileSync(new URL('../examples/logo.png', import.meta.url)).subarray(0, 33);
+test('a tall logo and a very wide one stay in their place too', () => {
+  for (const [w, h] of [[100, 400], [3000, 90]] as const) {
+    const tall = Buffer.from(head);
+    tall.writeUInt32BE(w, 16); tall.writeUInt32BE(h, 20);
+    const p = pictures(made({ logo: file(tall) }))[0]![0]!;
+    assert.ok(p.w <= 200 && p.h <= 60 && Math.abs(p.w / p.h - w / h) < 0.001);
+  }
+});
 test('a logo that isn\'t there or isn\'t a PNG is refused', () => {
   assert.throws(() => made({ logo: 'nothing.png' }), /logo can't be read/);
   assert.throws(() => made({ logo: 'brand.json' }), /isn't a PNG/);
+  for (const n of [12, 18, 23]) assert.throws(() => made({ logo: file(head.subarray(0, n)) }), /isn't a PNG/);
+  assert.throws(() => made({ logo: file(Buffer.concat([head.subarray(0, 12), Buffer.alloc(40)])) }), /isn't a PNG/);
 });
 test('the logo is in both files', async () => {
   const pages = layout(example('bakery'), { brand: made() });

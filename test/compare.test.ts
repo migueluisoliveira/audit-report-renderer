@@ -33,6 +33,9 @@ test('a check only one audit has can\'t be compared', () => {
   assert.deepEqual(kinds(then(phone('ok')), now(phone('ok'), other)), ['can\'t compare']);
   assert.deepEqual(kinds(then(phone('ok'), other), now(phone('ok'))), ['can\'t compare']);
 });
+test('ok in one place and not checked in another isn\'t ok', () => {
+  assert.deepEqual(kinds(then(phone('problem')), now(phone('ok'), phone('not checked'))), ['can\'t compare']);
+});
 test('a number that changed in a sentence doesn\'t make it another problem', () => {
   assert.deepEqual(kinds(then(finding({ text: 'Too wide (716)' })), now(finding({ text: 'Too wide (650)' }))), ['still there']);
 });
@@ -51,7 +54,8 @@ test('a rule isn\'t fixed because axe-core didn\'t run, or didn\'t see the whole
   assert.deepEqual(kinds(then(rule('label')), now(broken)), ['can\'t compare']);
   assert.deepEqual(kinds(then(broken), now(rule('label'))), ['can\'t compare']);
   const partly = check(but({ read: 'partly', why: 'it kept loading', findings: [rule('image-alt')] }));
-  assert.deepEqual(kinds(then(rule('label'), rule('image-alt')), partly), ['still there', 'can\'t compare']);
+  const c = compare(then(rule('label'), rule('image-alt')), partly);
+  assert.deepEqual(c.changes.map(x => [x.kind, x.text]), [['still there', 'Something (image-alt)'], ['can\'t compare', 'Something (label)']]);
   assert.deepEqual(kinds(then(rule('label')), now(phone('ok'))), ['can\'t compare', 'can\'t compare']);
 });
 
@@ -65,6 +69,7 @@ test('another site, another page, or an audit that isn\'t older is refused', () 
   const at = { at: OLD };
   assert.throws(() => compare(check(but({ ...at, url: 'https://butcher.example/' })), example('bakery')), /another page: https:\/\/butcher\.example\//);
   assert.throws(() => compare(check(but({ ...at, url: 'https://bakery.example/en' })), example('bakery')), /another page/);
+  assert.throws(() => compare(check(but({ ...at, url: 'https://bakery.example/?page=2' })), example('bakery')), /another page/);
   assert.throws(() => compare(example('bakery'), example('bakery-before')), /isn't older/);
   assert.throws(() => compare(example('bakery'), example('bakery')), /isn't older/);
   compare(check(but({ ...at, url: 'http://www.bakery.example/' })), example('bakery'));
