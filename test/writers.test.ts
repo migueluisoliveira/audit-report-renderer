@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import JSZip from 'jszip';
 import { getDocument } from 'pdfjs-dist/legacy/build/pdf.mjs';
+import { compare } from '../src/compare.ts';
 import { layout, PAGE } from '../src/layout.ts';
 import { pdf } from '../src/pdf.ts';
 import { pptx } from '../src/pptx.ts';
@@ -26,9 +27,9 @@ async function inPptx(file: Buffer) {
   return { slides, pages: slides.map(s => plain([...s.matchAll(/<a:t>([^<]*)<\/a:t>/g)].map(m => m[1]).join(''))), core: await zip.file('docProps/core.xml')!.async('string') };
 }
 
-for (const [name, audit] of [['bakery', example('bakery')], ['too-long', example('too-long')], ['unread', unread()]] as const)
+for (const [name, audit, comparison] of [['bakery', example('bakery')], ['too-long', example('too-long')], ['unread', unread()], ['compared', example('bakery'), compare(example('bakery-before'), example('bakery'))]] as const)
   test(`the PDF and the PPTX say the same on every page, and it's what the layout says: ${name}`, async () => {
-    const pages = layout(audit), [a, b] = [await inPdf(await pdf(pages, 'x')), await inPptx(await pptx(pages, 'x'))];
+    const pages = layout(audit, { comparison }), [a, b] = [await inPdf(await pdf(pages, 'x')), await inPptx(await pptx(pages, 'x'))];
     const want = pages.map(p => tight(words([p])));
     assert.deepEqual(a.pages.map(tight), want);
     assert.deepEqual(b.pages.map(tight), want);

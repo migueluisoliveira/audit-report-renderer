@@ -18,7 +18,7 @@ page 1
 659.3 273.2 226.7 19.5 1F2328 15 ok
 60.0 331.2 840.0 18.2 8A4B00 14 The page was only partly read: the page kept loading for more than 30 s. What wasn't found may still be there, so it's "not checked".
 60.0 506.0 760.0 13.0 59636E 10 www.bakery.example, 15 December 2026
-875.0 506.0 25.0 13.0 59636E 10 1 / 13
+875.0 506.0 45.0 13.0 59636E 10 1 / 13
 
 page 2
 0.0 0.0 960.0 8.0 1F2328 box
@@ -34,7 +34,7 @@ page 2
 172.0 450.7 728.0 14.3 59636E 11 person5@bakery.example
 172.0 467.0 728.0 14.3 59636E 11 person6@bakery.example
 60.0 506.0 760.0 13.0 59636E 10 www.bakery.example, 15 December 2026
-875.0 506.0 25.0 13.0 59636E 10 2 / 13
+875.0 506.0 45.0 13.0 59636E 10 2 / 13
 
 page 3
 0.0 0.0 960.0 8.0 1F2328 box
@@ -63,7 +63,7 @@ page 3
 172.0 444.0 728.0 14.3 59636E 11 person27@bakery.example
 172.0 460.3 728.0 14.3 59636E 11 person28@bakery.example
 60.0 506.0 760.0 13.0 59636E 10 www.bakery.example, 15 December 2026
-875.0 506.0 25.0 13.0 59636E 10 3 / 13
+875.0 506.0 45.0 13.0 59636E 10 3 / 13
 
 page 4
 0.0 0.0 960.0 8.0 1F2328 box
@@ -92,7 +92,7 @@ page 4
 172.0 444.0 728.0 14.3 59636E 11 person49@bakery.example
 172.0 460.3 728.0 14.3 59636E 11 person50@bakery.example
 60.0 506.0 760.0 13.0 59636E 10 www.bakery.example, 15 December 2026
-875.0 506.0 25.0 13.0 59636E 10 4 / 13
+875.0 506.0 45.0 13.0 59636E 10 4 / 13
 
 page 5
 0.0 0.0 960.0 8.0 1F2328 box
@@ -112,7 +112,7 @@ page 5
 172.0 291.0 728.0 19.5 1F2328 15 There's a map
 172.0 312.5 728.0 114.4 59636E 11 https://maps.google.com/maps?q=872z6zus20aql839xzybj6e3wtfq4o4ejpetidkz98qb7pkgncufhrdslj0if9xa9j60jnt46eykkq6z8tzvkyd1brbtjfkhaoo9a48l2 / yvl7mg4wt0cnqt4vfpugcu74wflc578pcmevith66aeorbca4jnxpwtyzcl05e66t9sn1ulnb41rv00unqr6fbzqsiufkfnqn5hva3nkfp7ghusjelblnqcuvxkknddkdq5g / miz4858ux1zccljwospxmwyx8homwl8nbbhmsu85ctzkiy3wwa2i2b0nhvs9df4k7dlpvbby1oicilso1u8xkw8wqv8c8jxm54hemkj9id8wfdj8lqds4rn4s7dis0ca / w7xem1f1csmmlmffaas7771ef7vkm69ddei1ig7u6vriheakcr81twj7x83p2k48b9mq2vktkutun84srxkugovml2gtc7aca9lopxzyp21s6fvcgld0azk1c9oxv6wi / awxgyn5w19fzkf2y7nbfsgii32w0uztzgvy6e51xok1shv8c7pl4o7w1208h5a1w4rmjvxjq84i5y4w6c1ql8lb3ticaovjuu2ordec2hpo48e8klmam6moa64uwqzi / vhqqgdvdyenpd5yxefj216ygkjck38742x1pqrarzvshk6mky8ilm9e8etbf63g7arqmmhqzr7ragzxk5vm5pkkvcnm837uikx612xue35rqjhq2653frx8gtaky6ly4l / cuopz8km43tyrv1ncd9mc75vqdixdz0xpw2xzbyii40qk27xxgljt6je59crma10r5kbgi0r92euq82kbvqqqyvdl1qgpgg5r0hy1372k46lswre277ms8yq837vdu3x / 9wjooxeq02s06kzoysuiq2n
 60.0 506.0 760.0 13.0 59636E 10 www.bakery.example, 15 December 2026
-875.0 506.0 25.0 13.0 59636E 10 5 / 13
+875.0 506.0 45.0 13.0 59636E 10 5 / 13
 
 page 6
 0.0 0.0 960.0 8.0 1F2328 box
@@ -121,7 +121,7 @@ page 6
 172.0 118.0 728.0 19.5 1F2328 15 A form asks for personal data, with no privacy link in it or next to it
 172.0 139.5 728.0 343.2 59636E 11 asks for: order corner early apron. crumb basket flour. street. basket basket early price sugar street corner crumb flour counter paper shelf sugar / butter bread price apron flour window butter dozen. street shelf counter order apron. crumb flour apron early morning shelf. crumb morning flour / dozen counter counter. bread sugar bread basket. morning oven price early sugar price corner oven paper paper apron oven butter butter dozen / butter window paper shelf early flour dozen window shelf shelf morning morning early paper early sugar street almond order. sugar street morning / basket morning corner price corner flour corner morning corner. flour window street. basket almond bread counter flour early order shelf counter flour / street paper bread order almond butter shelf dozen morning morning crumb morning street bread sugar basket window almond counter butter early / apron bread flour. corner crumb apron window corner order almond. basket price morning morning corner bread street butter flour counter flour shelf / paper bread paper butter shelf apron corner window morning apron paper oven crumb street street butter price corner butter street crumb sugar shelf / almond morning morning oven bread. crumb corner paper shelf shelf butter basket street morning apron corner almond butter shelf sugar paper / basket. sugar street basket order apron almond apron bread street dozen crumb corner street street price order bread window order street early / counter apron. paper order window oven window oven apron paper crumb oven sugar shelf basket order street crumb. apron window. early. flour / counter shelf price flour butter order crumb oven almond bread crumb order order oven apron. almond corner butter street. counter flour almond / street apron sugar street morning. early shelf street basket basket crumb counter morning morning bread early order butter flour flour early shelf flour / almond. paper early bread flour street dozen morning oven crumb. apron paper price early corner shelf paper almond paper apron oven corner / basket shelf flour flour bread early flour counter counter sugar shelf apron oven shelf crumb flour street crumb. early basket crumb paper bread / crumb butter early shelf. shelf crumb butter. street basket counter butter flour window apron. crumb bread shelf window order early. oven corner order / butter price oven counter oven price crumb sugar paper sugar. morning order basket crumb shelf apron almond sugar counter corner sugar apron / crumb counter bread crumb. almond paper almond counter oven price counter morning. early basket dozen almond window paper order window oven / price flour paper early window sugar almond early flour counter almond street apron. corner butter corner oven sugar counter crumb price bread / paper counter paper. flour oven basket flour crumb price. oven butter early almond oven. dozen. order sugar oven early corner flour dozen bread / street. apron street counter. window almond price oven shelf bread paper. street bread counter crumb dozen oven apron early sugar shelf apron / apron. counter dozen price crumb dozen almond early almond bread window almond basket counter basket paper window shelf window price flour / bread early oven price counter window butter sugar corner dozen. morning butter oven price sugar crumb almond counter morning order dozen oven / dozen. window price basket street oven shelf dozen oven street apron dozen butter early morning. crumb early order early price window flour basket
 60.0 506.0 760.0 13.0 59636E 10 www.bakery.example, 15 December 2026
-875.0 506.0 25.0 13.0 59636E 10 6 / 13
+875.0 506.0 45.0 13.0 59636E 10 6 / 13
 
 page 7
 0.0 0.0 960.0 8.0 1F2328 box
@@ -129,7 +129,7 @@ page 7
 60.0 120.0 104.0 16.9 B42318 13 bold Problem
 172.0 118.0 728.0 185.9 59636E 11 order flour oven dozen. crumb apron price shelf crumb. shelf street price shelf bread. oven bread counter apron crumb sugar crumb flour butter flour / basket counter early street paper crumb. window oven. flour almond crumb basket dozen window window dozen paper window price order dozen / order almond flour butter order street street. basket dozen sugar flour basket bread flour almond morning. counter. early basket price crumb window / street street almond. street street apron. dozen bread flour sugar almond crumb price butter corner corner dozen crumb corner price bread flour flour / morning basket window bread almond oven price sugar early counter order apron apron. sugar window bread shelf morning morning apron almond / crumb morning butter sugar morning. crumb window. crumb crumb street morning sugar almond apron almond counter window bread early counter / order price flour paper street dozen oven almond almond. oven flour counter counter butter dozen corner crumb almond. order counter butter morning / order shelf street. almond apron paper dozen street flour flour oven morning morning early crumb butter. counter counter street window oven morning / early morning almond corner counter window paper almond window. corner paper sugar sugar dozen butter street oven price basket street order flour / apron corner paper corner oven. dozen corner corner morning counter flour street sugar corner butter street oven bread morning morning price flour / crumb bread price oven window order counter paper paper paper flour oven counter street early window basket price bread butter morning morning / early dozen early. paper price almond dozen sugar counter apron shelf. price crumb morning. dozen paper butter bread basket shelf bread morning / dozen
 60.0 506.0 760.0 13.0 59636E 10 www.bakery.example, 15 December 2026
-875.0 506.0 25.0 13.0 59636E 10 7 / 13
+875.0 506.0 45.0 13.0 59636E 10 7 / 13
 
 page 8
 0.0 0.0 960.0 8.0 1F2328 box
@@ -155,7 +155,7 @@ page 8
 172.0 395.9 728.0 14.3 59636E 11 <div class="box-5">
 172.0 412.2 728.0 14.3 59636E 11 <span>Łódź → 5 €</span>
 60.0 506.0 760.0 13.0 59636E 10 www.bakery.example, 15 December 2026
-875.0 506.0 25.0 13.0 59636E 10 8 / 13
+875.0 506.0 45.0 13.0 59636E 10 8 / 13
 
 page 9
 0.0 0.0 960.0 8.0 1F2328 box
@@ -181,7 +181,7 @@ page 9
 172.0 395.9 728.0 14.3 59636E 11 <div class="box-10">
 172.0 412.2 728.0 14.3 59636E 11 <span>Łódź → 5 €</span>
 60.0 506.0 760.0 13.0 59636E 10 www.bakery.example, 15 December 2026
-875.0 506.0 25.0 13.0 59636E 10 9 / 13
+875.0 506.0 45.0 13.0 59636E 10 9 / 13
 
 page 10
 0.0 0.0 960.0 8.0 1F2328 box
@@ -207,7 +207,7 @@ page 10
 172.0 395.9 728.0 14.3 59636E 11 <div class="box-15">
 172.0 412.2 728.0 14.3 59636E 11 <span>Łódź → 5 €</span>
 60.0 506.0 760.0 13.0 59636E 10 www.bakery.example, 15 December 2026
-869.4 506.0 30.6 13.0 59636E 10 10 / 13
+869.4 506.0 50.6 13.0 59636E 10 10 / 13
 
 page 11
 0.0 0.0 960.0 8.0 1F2328 box
@@ -233,7 +233,7 @@ page 11
 172.0 395.9 728.0 14.3 59636E 11 <div class="box-20">
 172.0 412.2 728.0 14.3 59636E 11 <span>Łódź → 5 €</span>
 60.0 506.0 760.0 13.0 59636E 10 www.bakery.example, 15 December 2026
-869.4 506.0 30.6 13.0 59636E 10 11 / 13
+869.4 506.0 50.6 13.0 59636E 10 11 / 13
 
 page 12
 0.0 0.0 960.0 8.0 1F2328 box
@@ -259,7 +259,7 @@ page 12
 172.0 395.9 728.0 14.3 59636E 11 <div class="box-25">
 172.0 412.2 728.0 14.3 59636E 11 <span>Łódź → 5 €</span>
 60.0 506.0 760.0 13.0 59636E 10 www.bakery.example, 15 December 2026
-869.4 506.0 30.6 13.0 59636E 10 12 / 13
+869.4 506.0 50.6 13.0 59636E 10 12 / 13
 
 page 13
 0.0 0.0 960.0 8.0 1F2328 box
@@ -267,4 +267,4 @@ page 13
 60.0 120.0 104.0 16.9 8A4B00 13 bold Not checked
 172.0 118.0 728.0 19.5 1F2328 15 No title was found, but the page kept loading
 60.0 506.0 760.0 13.0 59636E 10 www.bakery.example, 15 December 2026
-869.4 506.0 30.6 13.0 59636E 10 13 / 13
+869.4 506.0 50.6 13.0 59636E 10 13 / 13

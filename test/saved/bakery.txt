@@ -17,7 +17,7 @@ page 1
 659.3 257.6 226.7 19.5 1F2328 15 ok
 60.0 315.6 840.0 18.2 59636E 14 "Not checked" means that nobody knows yet. It doesn't mean that something is wrong, or that it's fine.
 60.0 506.0 760.0 13.0 59636E 10 bakery.example, 15 December 2026
-880.5 506.0 19.5 13.0 59636E 10 1 / 6
+880.5 506.0 39.5 13.0 59636E 10 1 / 6
 
 page 2
 0.0 0.0 960.0 8.0 1F2328 box
@@ -32,7 +32,7 @@ page 2
 60.0 230.8 104.0 16.9 B42318 13 bold Problem
 172.0 228.8 728.0 19.5 1F2328 15 No address and no map were found
 60.0 506.0 760.0 13.0 59636E 10 bakery.example, 15 December 2026
-880.5 506.0 19.5 13.0 59636E 10 2 / 6
+880.5 506.0 39.5 13.0 59636E 10 2 / 6
 
 page 3
 0.0 0.0 960.0 8.0 1F2328 box
@@ -48,7 +48,7 @@ page 3
 60.0 247.1 104.0 16.9 1B6E3C 13 bold OK
 172.0 245.1 728.0 19.5 1F2328 15 Forms that ask for personal data have a privacy link
 60.0 506.0 760.0 13.0 59636E 10 bakery.example, 15 December 2026
-880.5 506.0 19.5 13.0 59636E 10 3 / 6
+880.5 506.0 39.5 13.0 59636E 10 3 / 6
 
 page 4
 0.0 0.0 960.0 8.0 1F2328 box
@@ -63,7 +63,7 @@ page 4
 172.0 213.6 728.0 19.5 1F2328 15 Zoom is switched off, or stops below 200%
 172.0 235.1 728.0 14.3 59636E 11 <meta name="viewport" content="width=device-width, user-scalable=0">
 60.0 506.0 760.0 13.0 59636E 10 bakery.example, 15 December 2026
-880.5 506.0 19.5 13.0 59636E 10 4 / 6
+880.5 506.0 39.5 13.0 59636E 10 4 / 6
 
 page 5
 0.0 0.0 960.0 8.0 1F2328 box
@@ -75,7 +75,7 @@ page 5
 172.0 165.8 728.0 19.5 1F2328 15 Elements must meet minimum color contrast ratio thresholds (color-contrast): a person has to look
 172.0 187.3 728.0 14.3 59636E 11 <td>Cakes</td>
 60.0 506.0 760.0 13.0 59636E 10 bakery.example, 15 December 2026
-880.5 506.0 19.5 13.0 59636E 10 5 / 6
+880.5 506.0 39.5 13.0 59636E 10 5 / 6
 
 page 6
 0.0 0.0 960.0 8.0 1F2328 box
@@ -93,4 +93,4 @@ page 6
 60.0 278.6 104.0 16.9 8A4B00 13 bold Not checked
 172.0 276.6 728.0 19.5 1F2328 15 No sitemap at /sitemap.xml, and robots.txt couldn't be read
 60.0 506.0 760.0 13.0 59636E 10 bakery.example, 15 December 2026
-880.5 506.0 19.5 13.0 59636E 10 6 / 6
+880.5 506.0 39.5 13.0 59636E 10 6 / 6

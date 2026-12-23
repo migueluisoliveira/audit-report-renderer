@@ -1,0 +1,165 @@
+page 1
+0.0 0.0 960.0 8.0 1B4965 box
+60.0 44.0 840.0 36.4 1B4965 28 bold Website audit
+60.0 118.0 840.0 23.4 9A3B26 18 bold https://bakery.example/
+60.0 141.4 840.0 18.2 59636E 14 Looked at on 15 December 2026
+60.0 179.6 266.7 116.0 F3F4F6 box
+60.0 179.6 6.0 116.0 B42318 box
+86.0 193.6 226.7 57.2 B42318 44 bold 6
+86.0 257.6 226.7 19.5 1F2328 15 problems
+346.7 179.6 266.7 116.0 F3F4F6 box
+346.7 179.6 6.0 116.0 8A4B00 box
+372.7 193.6 226.7 57.2 8A4B00 44 bold 5
+372.7 257.6 226.7 19.5 1F2328 15 not checked
+633.3 179.6 266.7 116.0 F3F4F6 box
+633.3 179.6 6.0 116.0 1B6E3C box
+659.3 193.6 226.7 57.2 1B6E3C 44 bold 7
+659.3 257.6 226.7 19.5 1F2328 15 ok
+60.0 315.6 840.0 18.2 59636E 14 "Not checked" means that nobody knows yet. It doesn't mean that something is wrong, or that it's fine.
+60.0 349.8 840.0 18.2 1B4965 14 bold Invented Studio
+60.0 368.0 840.0 18.2 59636E 14 hello@studio.example, +351 000 000 000
+700.0 30.0 200.0 60.0 picture picture
+60.0 506.0 760.0 13.0 59636E 10 bakery.example, 15 December 2026
+880.5 506.0 39.5 13.0 59636E 10 1 / 8
+
+page 2
+0.0 0.0 960.0 8.0 1B4965 box
+60.0 44.0 840.0 36.4 1B4965 28 bold What changed since 3 November 2026
+60.0 118.0 195.0 116.0 F3F4F6 box
+60.0 118.0 6.0 116.0 B42318 box
+86.0 132.0 155.0 57.2 B42318 44 bold 2
+86.0 196.0 155.0 19.5 1F2328 15 new
+275.0 118.0 195.0 116.0 F3F4F6 box
+275.0 118.0 6.0 116.0 B42318 box
+301.0 132.0 155.0 57.2 B42318 44 bold 4
+301.0 196.0 155.0 19.5 1F2328 15 still there
+490.0 118.0 195.0 116.0 F3F4F6 box
+490.0 118.0 6.0 116.0 8A4B00 box
+516.0 132.0 155.0 57.2 8A4B00 44 bold 5
+516.0 196.0 155.0 19.5 1F2328 15 can't compare
+705.0 118.0 195.0 116.0 F3F4F6 box
+705.0 118.0 6.0 116.0 1B6E3C box
+731.0 132.0 155.0 57.2 1B6E3C 44 bold 5
+731.0 196.0 155.0 19.5 1F2328 15 fixed
+60.0 256.0 104.0 16.9 B42318 13 bold New
+172.0 254.0 728.0 19.5 1F2328 15 Documents must have <title> element to aid in navigation (document-title)
+60.0 287.5 104.0 16.9 B42318 13 bold New
+172.0 285.5 728.0 19.5 1F2328 15 The page has no title
+60.0 319.0 104.0 16.9 B42318 13 bold Still there
+172.0 317.0 728.0 19.5 1F2328 15 No address and no map were found
+60.0 350.5 104.0 16.9 B42318 13 bold Still there
+172.0 348.5 728.0 19.5 1F2328 15 The page is wider than a phone's screen (716 instead of 412)
+60.0 382.0 104.0 16.9 B42318 13 bold Still there
+172.0 380.0 728.0 19.5 1F2328 15 Zoom is switched off, or stops below 200%
+60.0 413.5 104.0 16.9 B42318 13 bold Still there
+172.0 411.5 728.0 19.5 1F2328 15 The page asks search engines to leave it out
+60.0 445.0 104.0 16.9 8A4B00 13 bold Can't compare
+172.0 443.0 728.0 19.5 1F2328 15 WhatsApp is named, but there's no link that opens a chat. A button may do it, and this tool doesn't click
+172.0 464.5 728.0 14.3 59636E 11 Then: not checked. Now: not checked.
+60.0 506.0 760.0 13.0 59636E 10 bakery.example, 15 December 2026
+880.5 506.0 39.5 13.0 59636E 10 2 / 8
+
+page 3
+0.0 0.0 960.0 8.0 1B4965 box
+60.0 44.0 840.0 36.4 1B4965 28 bold What changed since 3 November 2026, continued
+60.0 120.0 104.0 16.9 8A4B00 13 bold Can't compare
+172.0 118.0 728.0 19.5 1F2328 15 The privacy page answered 503
+172.0 139.5 728.0 14.3 59636E 11 Then: a problem. Now: not checked.
+60.0 167.8 104.0 16.9 8A4B00 13 bold Can't compare
+172.0 165.8 728.0 19.5 1F2328 15 Elements must meet minimum color contrast ratio thresholds (color-contrast): a person has to look
+172.0 187.3 728.0 14.3 59636E 11 Then: not checked. Now: not checked.
+60.0 215.6 104.0 16.9 8A4B00 13 bold Can't compare
+172.0 213.6 728.0 19.5 1F2328 15 robots.txt answered 500
+172.0 235.1 728.0 14.3 59636E 11 Then: ok. Now: not checked.
+60.0 263.4 104.0 16.9 8A4B00 13 bold Can't compare
+172.0 261.4 728.0 19.5 1F2328 15 No sitemap at /sitemap.xml, and robots.txt couldn't be read
+172.0 282.9 728.0 14.3 59636E 11 Then: a problem. Now: not checked.
+60.0 311.2 104.0 16.9 1B6E3C 13 bold Fixed
+172.0 309.2 728.0 19.5 1F2328 15 What looks like a phone number is written on the page, but it isn't a link to call
+60.0 342.7 104.0 16.9 1B6E3C 13 bold Fixed
+172.0 340.7 728.0 19.5 1F2328 15 Known trackers were contacted before the visitor could choose anything
+60.0 374.2 104.0 16.9 1B6E3C 13 bold Fixed
+172.0 372.2 728.0 19.5 1F2328 15 A form asks for personal data, with no privacy link in it or next to it
+60.0 405.7 104.0 16.9 1B6E3C 13 bold Fixed
+172.0 403.7 728.0 19.5 1F2328 15 The page has no description for search engines
+60.0 437.2 104.0 16.9 1B6E3C 13 bold Fixed
+172.0 435.2 728.0 19.5 1F2328 15 Images must have alternative text (image-alt)
+60.0 466.7 840.0 18.2 59636E 14 3 checks were ok both times.
+60.0 506.0 760.0 13.0 59636E 10 bakery.example, 15 December 2026
+880.5 506.0 39.5 13.0 59636E 10 3 / 8
+
+page 4
+0.0 0.0 960.0 8.0 1B4965 box
+60.0 44.0 840.0 36.4 1B4965 28 bold Contact
+60.0 120.0 104.0 16.9 1B6E3C 13 bold OK
+172.0 118.0 728.0 19.5 1F2328 15 A phone number can be tapped
+172.0 139.5 728.0 14.3 59636E 11 tel:+351000000000
+60.0 167.8 104.0 16.9 8A4B00 13 bold Not checked
+172.0 165.8 728.0 19.5 1F2328 15 WhatsApp is named, but there's no link that opens a chat. A button may do it, and this tool doesn't click
+60.0 199.3 104.0 16.9 1B6E3C 13 bold OK
+172.0 197.3 728.0 19.5 1F2328 15 No email address, but there's a form
+60.0 230.8 104.0 16.9 B42318 13 bold Problem
+172.0 228.8 728.0 19.5 1F2328 15 No address and no map were found
+60.0 506.0 760.0 13.0 59636E 10 bakery.example, 15 December 2026
+880.5 506.0 39.5 13.0 59636E 10 4 / 8
+
+page 5
+0.0 0.0 960.0 8.0 1B4965 box
+60.0 44.0 840.0 36.4 1B4965 28 bold Privacy
+60.0 120.0 104.0 16.9 1B6E3C 13 bold OK
+172.0 118.0 728.0 19.5 1F2328 15 The page is encrypted
+172.0 139.5 728.0 14.3 59636E 11 https://bakery.example/
+60.0 167.8 104.0 16.9 1B6E3C 13 bold OK
+172.0 165.8 728.0 19.5 1F2328 15 No known tracker was contacted in the first 5 s, before any click
+60.0 199.3 104.0 16.9 8A4B00 13 bold Not checked
+172.0 197.3 728.0 19.5 1F2328 15 The privacy page answered 503
+172.0 218.8 728.0 14.3 59636E 11 https://bakery.example/privacy
+60.0 247.1 104.0 16.9 1B6E3C 13 bold OK
+172.0 245.1 728.0 19.5 1F2328 15 Forms that ask for personal data have a privacy link
+60.0 506.0 760.0 13.0 59636E 10 bakery.example, 15 December 2026
+880.5 506.0 39.5 13.0 59636E 10 5 / 8
+
+page 6
+0.0 0.0 960.0 8.0 1B4965 box
+60.0 44.0 840.0 36.4 1B4965 28 bold On a phone
+60.0 120.0 104.0 16.9 1B6E3C 13 bold OK
+172.0 118.0 728.0 19.5 1F2328 15 The page is made for phones
+172.0 139.5 728.0 14.3 59636E 11 width=device-width, user-scalable=0
+60.0 167.8 104.0 16.9 B42318 13 bold Problem
+172.0 165.8 728.0 19.5 1F2328 15 The page is wider than a phone's screen (716 instead of 412)
+172.0 187.3 728.0 14.3 59636E 11 <table></table>
+60.0 215.6 104.0 16.9 B42318 13 bold Problem
+172.0 213.6 728.0 19.5 1F2328 15 Zoom is switched off, or stops below 200%
+172.0 235.1 728.0 14.3 59636E 11 <meta name="viewport" content="width=device-width, user-scalable=0">
+60.0 506.0 760.0 13.0 59636E 10 bakery.example, 15 December 2026
+880.5 506.0 39.5 13.0 59636E 10 6 / 8
+
+page 7
+0.0 0.0 960.0 8.0 1B4965 box
+60.0 44.0 840.0 36.4 1B4965 28 bold Accessibility
+60.0 120.0 104.0 16.9 B42318 13 bold Problem
+172.0 118.0 728.0 19.5 1F2328 15 Documents must have <title> element to aid in navigation (document-title)
+172.0 139.5 728.0 14.3 59636E 11 <html lang="en">
+60.0 167.8 104.0 16.9 8A4B00 13 bold Not checked
+172.0 165.8 728.0 19.5 1F2328 15 Elements must meet minimum color contrast ratio thresholds (color-contrast): a person has to look
+172.0 187.3 728.0 14.3 59636E 11 <td>Cakes</td>
+60.0 506.0 760.0 13.0 59636E 10 bakery.example, 15 December 2026
+880.5 506.0 39.5 13.0 59636E 10 7 / 8
+
+page 8
+0.0 0.0 960.0 8.0 1B4965 box
+60.0 44.0 840.0 36.4 1B4965 28 bold Search engines
+60.0 120.0 104.0 16.9 B42318 13 bold Problem
+172.0 118.0 728.0 19.5 1F2328 15 The page has no title
+60.0 151.5 104.0 16.9 1B6E3C 13 bold OK
+172.0 149.5 728.0 19.5 1F2328 15 The page has a description
+172.0 171.0 728.0 14.3 59636E 11 Bread and cakes, baked every morning
+60.0 199.3 104.0 16.9 B42318 13 bold Problem
+172.0 197.3 728.0 19.5 1F2328 15 The page asks search engines to leave it out
+172.0 218.8 728.0 14.3 59636E 11 <meta name="robots" content="noindex">
+60.0 247.1 104.0 16.9 8A4B00 13 bold Not checked
+172.0 245.1 728.0 19.5 1F2328 15 robots.txt answered 500
+60.0 278.6 104.0 16.9 8A4B00 13 bold Not checked
+172.0 276.6 728.0 19.5 1F2328 15 No sitemap at /sitemap.xml, and robots.txt couldn't be read
+60.0 506.0 760.0 13.0 59636E 10 bakery.example, 15 December 2026
+880.5 506.0 39.5 13.0 59636E 10 8 / 8

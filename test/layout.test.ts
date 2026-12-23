@@ -2,17 +2,22 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { layout, PAGE, type Page } from '../src/layout.ts';
+import { brand } from '../src/brand.ts';
+import { compare } from '../src/compare.ts';
 import { width, wrap } from '../src/text.ts';
 import { check } from '../src/check.ts';
 import type { Audit } from '../src/types.ts';
-import { but, example, finding, tight, unread, withFindings, words } from './help.ts';
+import { but, example, finding, raw, tight, unread, withFindings, words } from './help.ts';
 
-const all = (): [string, Audit][] => [['bakery', example('bakery')], ['bakery-before', example('bakery-before')], ['too-long', example('too-long')], ['unread', unread()]];
+const mine = brand(raw('brand'), new URL('../examples/brand.json', import.meta.url).pathname);
+type Extra = Parameters<typeof layout>[1];
+const all = (): [string, Audit, Extra?][] => [['bakery', example('bakery')], ['too-long', example('too-long')], ['unread', unread()],
+  ['compared', example('bakery'), { comparison: compare(example('bakery-before'), example('bakery')), brand: mine }], ['unread-compared', unread(), { comparison: compare(example('bakery-before'), unread()), brand: mine }]];
 const texts = (p: Page) => p.filter(i => i.kind === 'text');
 
 test('every finding and every piece of evidence is in the report, however many and however long', () => {
-  for (const [name, a] of all()) {
-    let rest = tight(layout(a).flatMap(p => texts(p).filter(t => t.x > 100 && t.y < 500)).flatMap(t => t.lines).join(''));
+  for (const [name, a, extra] of all()) {
+    let rest = tight(layout(a, extra).filter(p => !/^What changed/.test(texts(p)[0]!.lines[0]!)).flatMap(p => texts(p).filter(t => t.x > 100 && t.y < 500)).flatMap(t => t.lines).join(''));
     for (const f of a.read === 'no' ? [] : a.findings) for (const s of [f.text, ...f.evidence]) {
       const at = rest.indexOf(tight(s));
       assert.notEqual(at, -1, `${name}: ${s.slice(0, 80)}`);
@@ -22,7 +27,7 @@ test('every finding and every piece of evidence is in the report, however many a
 });
 
 test('nothing leaves its page or lies on other text', () => {
-  for (const [name, a] of all()) layout(a).forEach((p, n) => {
+  for (const [name, a, extra] of all()) layout(a, extra).forEach((p, n) => {
     const t = texts(p);
     for (const i of t) {
       assert.ok(i.x >= 0 && i.y >= 0 && i.x + i.w <= PAGE.width && i.y + i.h <= PAGE.height, `${name} page ${n + 1}: ${i.lines[0]}`);
@@ -95,9 +100,9 @@ test('a host too long for the last line is left out there, not cut', () => {
 
 /** Text and places, not bytes. After a wanted change: UPDATE=1 npm test, then look at the difference. */
 test('the saved layouts haven\'t changed', () => {
-  for (const [name, a] of all()) {
+  for (const [name, a, extra] of all()) {
     const file = new URL(`saved/${name}.txt`, import.meta.url);
-    const now = layout(a).map((p, i) => `page ${i + 1}\n${p.map(t => `${[t.x, t.y, t.w, t.h].map(n => n.toFixed(1)).join(' ')} ${t.color} ${t.kind === 'text' ? `${t.size}${t.bold ? ' bold' : ''} ${t.lines.join(' / ')}` : 'box'}`).join('\n')}\n`).join('\n');
+    const now = layout(a, extra).map((p, i) => `page ${i + 1}\n${p.map(t => `${[t.x, t.y, t.w, t.h].map(n => n.toFixed(1)).join(' ')} ${t.kind === 'picture' ? 'picture' : t.color} ${t.kind === 'text' ? `${t.size}${t.bold ? ' bold' : ''} ${t.lines.join(' / ')}` : t.kind}`).join('\n')}\n`).join('\n');
     if (process.env.UPDATE) writeFileSync(file, now);
     assert.ok(existsSync(file) && readFileSync(file, 'utf8') === now, `${name} is different`);
   }

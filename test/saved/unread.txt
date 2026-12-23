@@ -6,4 +6,4 @@ page 1
 60.0 175.6 840.0 19.5 1F2328 15 Why: the server didn't answer
 60.0 211.1 840.0 19.5 8A4B00 15 bold 17 things not checked. This report says nothing about whether they're right or wrong.
 60.0 506.0 760.0 13.0 59636E 10 bakery.example, 15 December 2026
-880.5 506.0 19.5 13.0 59636E 10 1 / 1
+880.5 506.0 39.5 13.0 59636E 10 1 / 1
