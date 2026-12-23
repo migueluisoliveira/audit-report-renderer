@@ -1,0 +1,360 @@
+{
+  "format": 1,
+  "url": "https://bakery.example/",
+  "finalUrl": "https://www.bakery.example/start",
+  "at": "2026-12-15T10:40:00.000Z",
+  "read": "partly",
+  "why": "the page kept loading for more than 30 s",
+  "findings": [
+    {
+      "id": "phone",
+      "area": "contact",
+      "answer": "problem",
+      "text": "No phone number was found, and this sentence is far too long: window almond early. almond counter oven price shelf morning bread morning order counter basket apron almond shelf morning price bread paper counter street butter butter window oven sugar morning corner flour order. order sugar basket paper price crumb oven morning apron dozen shelf bread. early counter crumb. counter flour butter apron early order counter almond shelf bread sugar basket paper order order oven. shelf flour price window oven street butter order window corner. butter butter corner oven window window morning oven crumb paper oven early paper shelf corner crumb street morning almond early morning order. apron morning oven sugar almond order order bread morning almond price. order apron price corner sugar. oven dozen morning flour. early street counter early price order counter corner almond dozen basket butter sugar. order corner price shelf flour crumb bread bread dozen corner apron early butter basket shelf bread apron price sugar paper street apron almond apron crumb early apron basket basket early. shelf basket counter apron. early dozen paper paper early dozen corner window counter almond window window window",
+      "evidence": []
+    },
+    {
+      "id": "email",
+      "area": "contact",
+      "answer": "problem",
+      "text": "An email address is written on the page, but it isn't a link",
+      "evidence": [
+        "person1@bakery.example",
+        "person2@bakery.example",
+        "person3@bakery.example",
+        "person4@bakery.example",
+        "person5@bakery.example",
+        "person6@bakery.example",
+        "person7@bakery.example",
+        "person8@bakery.example",
+        "person9@bakery.example",
+        "person10@bakery.example",
+        "person11@bakery.example",
+        "person12@bakery.example",
+        "person13@bakery.example",
+        "person14@bakery.example",
+        "person15@bakery.example",
+        "person16@bakery.example",
+        "person17@bakery.example",
+        "person18@bakery.example",
+        "person19@bakery.example",
+        "person20@bakery.example",
+        "person21@bakery.example",
+        "person22@bakery.example",
+        "person23@bakery.example",
+        "person24@bakery.example",
+        "person25@bakery.example",
+        "person26@bakery.example",
+        "person27@bakery.example",
+        "person28@bakery.example",
+        "person29@bakery.example",
+        "person30@bakery.example",
+        "person31@bakery.example",
+        "person32@bakery.example",
+        "person33@bakery.example",
+        "person34@bakery.example",
+        "person35@bakery.example",
+        "person36@bakery.example",
+        "person37@bakery.example",
+        "person38@bakery.example",
+        "person39@bakery.example",
+        "person40@bakery.example",
+        "person41@bakery.example",
+        "person42@bakery.example",
+        "person43@bakery.example",
+        "person44@bakery.example",
+        "person45@bakery.example",
+        "person46@bakery.example",
+        "person47@bakery.example",
+        "person48@bakery.example",
+        "person49@bakery.example",
+        "person50@bakery.example",
+        "person51@bakery.example",
+        "person52@bakery.example",
+        "person53@bakery.example",
+        "person54@bakery.example",
+        "person55@bakery.example",
+        "person56@bakery.example",
+        "person57@bakery.example",
+        "person58@bakery.example",
+        "person59@bakery.example",
+        "person60@bakery.example"
+      ]
+    },
+    {
+      "id": "address",
+      "area": "contact",
+      "answer": "ok",
+      "text": "There's a map",
+      "evidence": [
+        "https://maps.google.com/maps?q=872z6zus20aql839xzybj6e3wtfq4o4ejpetidkz98qb7pkgncufhrdslj0if9xa9j60jnt46eykkq6z8tzvkyd1brbtjfkhaoo9a48l2yvl7mg4wt0cnqt4vfpugcu74wflc578pcmevith66aeorbca4jnxpwtyzcl05e66t9sn1ulnb41rv00unqr6fbzqsiufkfnqn5hva3nkfp7ghusjelblnqcuvxkknddkdq5gmiz4858ux1zccljwospxmwyx8homwl8nbbhmsu85ctzkiy3wwa2i2b0nhvs9df4k7dlpvbby1oicilso1u8xkw8wqv8c8jxm54hemkj9id8wfdj8lqds4rn4s7dis0caw7xem1f1csmmlmffaas7771ef7vkm69ddei1ig7u6vriheakcr81twj7x83p2k48b9mq2vktkutun84srxkugovml2gtc7aca9lopxzyp21s6fvcgld0azk1c9oxv6wiawxgyn5w19fzkf2y7nbfsgii32w0uztzgvy6e51xok1shv8c7pl4o7w1208h5a1w4rmjvxjq84i5y4w6c1ql8lb3ticaovjuu2ordec2hpo48e8klmam6moa64uwqzivhqqgdvdyenpd5yxefj216ygkjck38742x1pqrarzvshk6mky8ilm9e8etbf63g7arqmmhqzr7ragzxk5vm5pkkvcnm837uikx612xue35rqjhq2653frx8gtaky6ly4lcuopz8km43tyrv1ncd9mc75vqdixdz0xpw2xzbyii40qk27xxgljt6je59crma10r5kbgi0r92euq82kbvqqqyvdl1qgpgg5r0hy1372k46lswre277ms8yq837vdu3x9wjooxeq02s06kzoysuiq2n"
+      ]
+    },
+    {
+      "id": "forms",
+      "area": "privacy",
+      "answer": "problem",
+      "text": "A form asks for personal data, with no privacy link in it or next to it",
+      "evidence": [
+        "asks for: order corner early apron. crumb basket flour. street. basket basket early price sugar street corner crumb flour counter paper shelf sugar butter bread price apron flour window butter dozen. street shelf counter order apron. crumb flour apron early morning shelf. crumb morning flour dozen counter counter. bread sugar bread basket. morning oven price early sugar price corner oven paper paper apron oven butter butter dozen butter window paper shelf early flour dozen window shelf shelf morning morning early paper early sugar street almond order. sugar street morning basket morning corner price corner flour corner morning corner. flour window street. basket almond bread counter flour early order shelf counter flour street paper bread order almond butter shelf dozen morning morning crumb morning street bread sugar basket window almond counter butter early apron bread flour. corner crumb apron window corner order almond. basket price morning morning corner bread street butter flour counter flour shelf paper bread paper butter shelf apron corner window morning apron paper oven crumb street street butter price corner butter street crumb sugar shelf almond morning morning oven bread. crumb corner paper shelf shelf butter basket street morning apron corner almond butter shelf sugar paper basket. sugar street basket order apron almond apron bread street dozen crumb corner street street price order bread window order street early counter apron. paper order window oven window oven apron paper crumb oven sugar shelf basket order street crumb. apron window. early. flour counter shelf price flour butter order crumb oven almond bread crumb order order oven apron. almond corner butter street. counter flour almond street apron sugar street morning. early shelf street basket basket crumb counter morning morning bread early order butter flour flour early shelf flour almond. paper early bread flour street dozen morning oven crumb. apron paper price early corner shelf paper almond paper apron oven corner basket shelf flour flour bread early flour counter counter sugar shelf apron oven shelf crumb flour street crumb. early basket crumb paper bread crumb butter early shelf. shelf crumb butter. street basket counter butter flour window apron. crumb bread shelf window order early. oven corner order butter price oven counter oven price crumb sugar paper sugar. morning order basket crumb shelf apron almond sugar counter corner sugar apron crumb counter bread crumb. almond paper almond counter oven price counter morning. early basket dozen almond window paper order window oven price flour paper early window sugar almond early flour counter almond street apron. corner butter corner oven sugar counter crumb price bread paper counter paper. flour oven basket flour crumb price. oven butter early almond oven. dozen. order sugar oven early corner flour dozen bread street. apron street counter. window almond price oven shelf bread paper. street bread counter crumb dozen oven apron early sugar shelf apron apron. counter dozen price crumb dozen almond early almond bread window almond basket counter basket paper window shelf window price flour bread early oven price counter window butter sugar corner dozen. morning butter oven price sugar crumb almond counter morning order dozen oven dozen. window price basket street oven shelf dozen oven street apron dozen butter early morning. crumb early order early price window flour basket order flour oven dozen. crumb apron price shelf crumb. shelf street price shelf bread. oven bread counter apron crumb sugar crumb flour butter flour basket counter early street paper crumb. window oven. flour almond crumb basket dozen window window dozen paper window price order dozen order almond flour butter order street street. basket dozen sugar flour basket bread flour almond morning. counter. early basket price crumb window street street almond. street street apron. dozen bread flour sugar almond crumb price butter corner corner dozen crumb corner price bread flour flour morning basket window bread almond oven price sugar early counter order apron apron. sugar window bread shelf morning morning apron almond crumb morning butter sugar morning. crumb window. crumb crumb street morning sugar almond apron almond counter window bread early counter order price flour paper street dozen oven almond almond. oven flour counter counter butter dozen corner crumb almond. order counter butter morning order shelf street. almond apron paper dozen street flour flour oven morning morning early crumb butter. counter counter street window oven morning early morning almond corner counter window paper almond window. corner paper sugar sugar dozen butter street oven price basket street order flour apron corner paper corner oven. dozen corner corner morning counter flour street sugar corner butter street oven bread morning morning price flour crumb bread price oven window order counter paper paper paper flour oven counter street early window basket price bread butter morning morning early dozen early. paper price almond dozen sugar counter apron shelf. price crumb morning. dozen paper butter bread basket shelf bread morning dozen"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 1 was broken (invented-rule-1)",
+      "evidence": [
+        "<div class=\"box-1\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 2 was broken (invented-rule-2)",
+      "evidence": [
+        "<div class=\"box-2\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 3 was broken (invented-rule-3)",
+      "evidence": [
+        "<div class=\"box-3\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 4 was broken (invented-rule-4)",
+      "evidence": [
+        "<div class=\"box-4\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 5 was broken (invented-rule-5)",
+      "evidence": [
+        "<div class=\"box-5\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 6 was broken (invented-rule-6)",
+      "evidence": [
+        "<div class=\"box-6\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 7 was broken (invented-rule-7)",
+      "evidence": [
+        "<div class=\"box-7\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 8 was broken (invented-rule-8)",
+      "evidence": [
+        "<div class=\"box-8\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 9 was broken (invented-rule-9)",
+      "evidence": [
+        "<div class=\"box-9\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 10 was broken (invented-rule-10)",
+      "evidence": [
+        "<div class=\"box-10\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 11 was broken (invented-rule-11)",
+      "evidence": [
+        "<div class=\"box-11\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 12 was broken (invented-rule-12)",
+      "evidence": [
+        "<div class=\"box-12\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 13 was broken (invented-rule-13)",
+      "evidence": [
+        "<div class=\"box-13\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 14 was broken (invented-rule-14)",
+      "evidence": [
+        "<div class=\"box-14\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 15 was broken (invented-rule-15)",
+      "evidence": [
+        "<div class=\"box-15\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 16 was broken (invented-rule-16)",
+      "evidence": [
+        "<div class=\"box-16\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 17 was broken (invented-rule-17)",
+      "evidence": [
+        "<div class=\"box-17\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 18 was broken (invented-rule-18)",
+      "evidence": [
+        "<div class=\"box-18\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 19 was broken (invented-rule-19)",
+      "evidence": [
+        "<div class=\"box-19\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 20 was broken (invented-rule-20)",
+      "evidence": [
+        "<div class=\"box-20\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 21 was broken (invented-rule-21)",
+      "evidence": [
+        "<div class=\"box-21\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 22 was broken (invented-rule-22)",
+      "evidence": [
+        "<div class=\"box-22\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 23 was broken (invented-rule-23)",
+      "evidence": [
+        "<div class=\"box-23\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 24 was broken (invented-rule-24)",
+      "evidence": [
+        "<div class=\"box-24\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Invented rule number 25 was broken (invented-rule-25)",
+      "evidence": [
+        "<div class=\"box-25\">",
+        "<span>Łódź → 5 €</span>"
+      ]
+    },
+    {
+      "id": "title",
+      "area": "search",
+      "answer": "not checked",
+      "text": "No title was found, but the page kept loading",
+      "evidence": []
+    }
+  ]
+}
