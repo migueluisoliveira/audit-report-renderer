@@ -89,7 +89,9 @@ npm test   # 80 tests, no internet, no key
 - **All nine pairs of answers**, then and now, have their own test.
 - **Saved layouts** compare text and places, not bytes, because both formats have dates inside.
 
-To check that the tests guard real behaviour, I took 85 rules out, one at a time. In the first round 23 went unnoticed. Three of those did nothing useful, and they're gone. The rest have tests now, and the last round caught all 82.
+To check that the tests guard real behaviour, I took 85 rules out, one at a time. In the first round 23 went unnoticed. Three of those did nothing useful, and they're gone. The rest have tests now, and the last round, with one rule more, caught all 83.
+
+Looking at every page found what no test had: in the slides, a full page of small text ran into the last line. The line breaks were the cause, and there's a test for it now.
 
 ## Non-goals
 

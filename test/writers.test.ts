@@ -39,11 +39,17 @@ for (const [name, audit, comparison] of [['bakery', example('bakery')], ['too-lo
 test('PowerPoint is told where everything is, and may neither wrap nor shrink it', async () => {
   const pages = layout(example('too-long')), { slides } = await inPptx(await pptx(pages, 'x'));
   slides.forEach((s, n) => {
-    assert.equal(s.match(/<a:br\b/g)?.length ?? 0, pages[n]!.reduce((k, i) => k + (i.kind === 'text' ? i.lines.length - 1 : 0), 0), 'lines end where the layout says');
+    const lines = [...s.matchAll(/<a:p>(.*?)<\/a:p>/g)].map(m => plain([...m[1]!.matchAll(/<a:t>([^<]*)<\/a:t>/g)].map(t => t[1]).join(''))).filter(Boolean);
+    assert.deepEqual(lines, pages[n]!.flatMap(i => i.kind === 'text' ? i.lines : []), 'lines end where the layout says');
+    // A paragraph's settings may only stand at its start. pptxgenjs's soft breaks put them in the middle.
+    assert.equal(s.match(/<a:pPr\b/g)?.length, s.match(/<a:p><a:pPr\b/g)?.length);
+    assert.doesNotMatch(s, /<a:br\b/);
     const places = [...s.matchAll(/<a:off x="(\d+)" y="(\d+)"\/><a:ext cx="(\d+)" cy="(\d+)"\/>/g)].map(m => m.slice(1, 5).map(v => Number(v) / 12700)).slice(-pages[n]!.length);
     pages[n]!.forEach((i, k) => [i.x, i.y, i.w, i.h].forEach((v, d) => assert.ok(Math.abs(v - places[k]![d]!) < 0.01, `slide ${n + 1}, item ${k}`)));
     assert.equal(s.match(/<a:bodyPr[^>]*wrap="none"/g)?.length, pages[n]!.filter(i => i.kind === 'text').length);
     assert.doesNotMatch(s, /normAutofit|spAutoFit/);
+    // Some viewers round the line spacing.
+    for (const [, v] of s.matchAll(/<a:spcPts val="(\d+)"/g)) assert.equal(Number(v) % 100, 0);
   });
 });
 

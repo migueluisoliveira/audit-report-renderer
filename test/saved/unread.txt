@@ -1,9 +1,9 @@
 page 1
 0.0 0.0 960.0 8.0 1F2328 box
-60.0 44.0 840.0 36.4 1F2328 28 bold This website couldn't be read
-60.0 118.0 840.0 23.4 1F2328 18 bold https://bakery.example/
-60.0 141.4 840.0 18.2 59636E 14 Tried on 15 December 2026
-60.0 175.6 840.0 19.5 1F2328 15 Why: the server didn't answer
-60.0 211.1 840.0 19.5 8A4B00 15 bold 17 things not checked. This report says nothing about whether they're right or wrong.
+60.0 44.0 840.0 36.0 1F2328 28 bold This website couldn't be read
+60.0 118.0 840.0 23.0 1F2328 18 bold https://bakery.example/
+60.0 141.0 840.0 18.0 59636E 14 Tried on 15 December 2026
+60.0 175.0 840.0 20.0 1F2328 15 Why: the server didn't answer
+60.0 211.0 840.0 20.0 8A4B00 15 bold 17 things not checked. This report says nothing about whether they're right or wrong.
 60.0 506.0 760.0 13.0 59636E 10 bakery.example, 15 December 2026
 880.5 506.0 39.5 13.0 59636E 10 1 / 1

@@ -5,7 +5,8 @@ import { AREAS, type Answer, type Area, type Audit, type Finding } from './types
 
 /** Sizes in points. The page is a 16:9 slide, 13⅓ × 7½ inches. */
 export const PAGE = { width: 960, height: 540 };
-export const LINE = 1.3;
+/** Whole points, because some viewers round, and over a page of small lines that adds up. */
+export const lineHeight = (size: number) => Math.round(size * 1.3);
 const LEFT = 60, RIGHT = 900, TOP = 118, BOTTOM = 488, MARK = 112;
 
 export type Item =
@@ -36,7 +37,7 @@ class Book {
 
   /** Lines that were measured. Gives back where they end. */
   put(x: number, y: number, w: number, lines: string[], style: Style, color: string): number {
-    const h = lines.length * style.size * LINE;
+    const h = lines.length * lineHeight(style.size);
     this.page.push({ kind: 'text', x, y, w, h, lines, size: style.size, bold: !!style.bold, color });
     return y + h;
   }
@@ -56,7 +57,7 @@ class Book {
   /** Goes on with the text on the next page when this one is full. `again` is drawn at the top of each part. */
   flow(x: number, s: string, style: Style, color: string, again = () => {}) {
     let lines = wrap(s, style, RIGHT - x);
-    const high = style.size * LINE;
+    const high = lineHeight(style.size);
     while (lines.length) {
       const fit = Math.floor((BOTTOM - this.y + 0.01) / high);
       if (fit < 1) { this.turn(); again(); continue; }
@@ -68,12 +69,12 @@ class Book {
   /** One line of the report: a word in colour, a sentence, and what it was seen on. */
   entry(mark: { word: string; color: string }, text: string, small: string[]) {
     const x = LEFT + MARK, big = { size: 15 }, little = { size: 11 };
-    const h = (s: string, st: Style) => wrap(s, st, RIGHT - x).length * st.size * LINE;
+    const h = (s: string, st: Style) => wrap(s, st, RIGHT - x).length * lineHeight(st.size);
     const high = h(text, big) + small.reduce((n, s) => n + h(s, little) + 2, 0);
     // Kept together when a page can hold it. Otherwise it starts here and goes on.
     if (!this.room(high) && high <= BOTTOM - TOP) this.turn();
     const label = () => { this.put(LEFT, this.y + 2, MARK - 8, [mark.word], { size: 13, bold: true }, mark.color); };
-    if (!this.room(big.size * LINE)) this.turn();
+    if (!this.room(lineHeight(big.size))) this.turn();
     label();
     this.flow(x, text, big, INK, label);
     for (const s of small) { this.y += 2; this.flow(x, s, little, GREY, label); }

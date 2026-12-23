@@ -1,13 +1,13 @@
 page 1
 0.0 0.0 960.0 8.0 1B4965 box
-60.0 44.0 840.0 36.4 1B4965 28 bold This website couldn't be read
-60.0 118.0 840.0 23.4 9A3B26 18 bold https://bakery.example/
-60.0 141.4 840.0 18.2 59636E 14 Tried on 15 December 2026
-60.0 175.6 840.0 19.5 1F2328 15 Why: the server didn't answer
-60.0 211.1 840.0 19.5 8A4B00 15 bold 17 things not checked. This report says nothing about whether they're right or wrong.
-60.0 230.6 840.0 18.2 59636E 14 So it can't be compared with the audit of 3 November 2026.
-60.0 264.8 840.0 18.2 1B4965 14 bold Invented Studio
-60.0 283.0 840.0 18.2 59636E 14 hello@studio.example, +351 000 000 000
+60.0 44.0 840.0 36.0 1B4965 28 bold This website couldn't be read
+60.0 118.0 840.0 23.0 9A3B26 18 bold https://bakery.example/
+60.0 141.0 840.0 18.0 59636E 14 Tried on 15 December 2026
+60.0 175.0 840.0 20.0 1F2328 15 Why: the server didn't answer
+60.0 211.0 840.0 20.0 8A4B00 15 bold 17 things not checked. This report says nothing about whether they're right or wrong.
+60.0 231.0 840.0 18.0 59636E 14 So it can't be compared with the audit of 3 November 2026.
+60.0 265.0 840.0 18.0 1B4965 14 bold Invented Studio
+60.0 283.0 840.0 18.0 59636E 14 hello@studio.example, +351 000 000 000
 700.0 30.0 200.0 60.0 picture picture
 60.0 506.0 760.0 13.0 59636E 10 bakery.example, 15 December 2026
 880.5 506.0 39.5 13.0 59636E 10 1 / 1
