@@ -1,0 +1,30 @@
+{
+  "name": "audit-report-renderer",
+  "version": "0.1.0",
+  "description": "Turns a website audit into slides (PPTX) and a PDF. The report can't say more than the audit found: what wasn't checked is printed as \"not checked\". Plain code, no model.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "bin": {
+    "audit-report": "src/cli.ts"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc",
+    "check": "npm run typecheck && npm test"
+  },
+  "dependencies": {
+    "fontkit": "^3.1.1",
+    "pdfkit": "^0.21.0",
+    "pptxgenjs": "^4.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pdfkit": "^0.17.7",
+    "jszip": "^3.10.2",
+    "pdfjs-dist": "^6.5.438",
+    "typescript": "^7.1.2"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "format": 1,
+  "url": "https://bakery.example/",
+  "finalUrl": "https://bakery.example/",
+  "at": "2026-12-15T10:40:00.000Z",
+  "read": "yes",
+  "why": "",
+  "findings": [
+    {
+      "id": "phone",
+      "area": "contact",
+      "answer": "ok",
+      "text": "A phone number can be tapped",
+      "evidence": [
+        "tel:+351000000000"
+      ]
+    },
+    {
+      "id": "whatsapp",
+      "area": "contact",
+      "answer": "not checked",
+      "text": "WhatsApp is named, but there's no link that opens a chat. A button may do it, and this tool doesn't click",
+      "evidence": []
+    },
+    {
+      "id": "email",
+      "area": "contact",
+      "answer": "ok",
+      "text": "No email address, but there's a form",
+      "evidence": []
+    },
+    {
+      "id": "address",
+      "area": "contact",
+      "answer": "problem",
+      "text": "No address and no map were found",
+      "evidence": []
+    },
+    {
+      "id": "https",
+      "area": "privacy",
+      "answer": "ok",
+      "text": "The page is encrypted",
+      "evidence": [
+        "https://bakery.example/"
+      ]
+    },
+    {
+      "id": "trackers",
+      "area": "privacy",
+      "answer": "ok",
+      "text": "No known tracker was contacted in the first 5 s, before any click",
+      "evidence": []
+    },
+    {
+      "id": "privacy-page",
+      "area": "privacy",
+      "answer": "not checked",
+      "text": "The privacy page answered 503",
+      "evidence": [
+        "https://bakery.example/privacy"
+      ]
+    },
+    {
+      "id": "forms",
+      "area": "privacy",
+      "answer": "ok",
+      "text": "Forms that ask for personal data have a privacy link",
+      "evidence": []
+    },
+    {
+      "id": "viewport",
+      "area": "phone",
+      "answer": "ok",
+      "text": "The page is made for phones",
+      "evidence": [
+        "width=device-width, user-scalable=0"
+      ]
+    },
+    {
+      "id": "width",
+      "area": "phone",
+      "answer": "problem",
+      "text": "The page is wider than a phone's screen (716 instead of 412)",
+      "evidence": [
+        "<table></table>"
+      ]
+    },
+    {
+      "id": "zoom",
+      "area": "phone",
+      "answer": "problem",
+      "text": "Zoom is switched off, or stops below 200%",
+      "evidence": [
+        "<meta name=\"viewport\" content=\"width=device-width, user-scalable=0\">"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "problem",
+      "text": "Documents must have <title> element to aid in navigation (document-title)",
+      "evidence": [
+        "<html lang=\"en\">"
+      ]
+    },
+    {
+      "id": "axe",
+      "area": "accessibility",
+      "answer": "not checked",
+      "text": "Elements must meet minimum color contrast ratio thresholds (color-contrast): a person has to look",
+      "evidence": [
+        "<td>Cakes</td>"
+      ]
+    },
+    {
+      "id": "title",
+      "area": "search",
+      "answer": "problem",
+      "text": "The page has no title",
+      "evidence": []
+    },
+    {
+      "id": "description",
+      "area": "search",
+      "answer": "ok",
+      "text": "The page has a description",
+      "evidence": [
+        "Bread and cakes, baked every morning"
+      ]
+    },
+    {
+      "id": "noindex",
+      "area": "search",
+      "answer": "problem",
+      "text": "The page asks search engines to leave it out",
+      "evidence": [
+        "<meta name=\"robots\" content=\"noindex\">"
+      ]
+    },
+    {
+      "id": "robots",
+      "area": "search",
+      "answer": "not checked",
+      "text": "robots.txt answered 500",
+      "evidence": []
+    },
+    {
+      "id": "sitemap",
+      "area": "search",
+      "answer": "not checked",
+      "text": "No sitemap at /sitemap.xml, and robots.txt couldn't be read",
+      "evidence": []
+    }
+  ]
+}
